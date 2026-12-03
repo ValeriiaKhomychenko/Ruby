@@ -1,0 +1,15 @@
+[
+  {
+    "id": 1,
+    "date": "2026-11-20",
+    "amount_in_kopecks": 8500,
+    "category": "transport",
+    "description": "Квиток на потяг"
+  },
+  {
+    "date": "2026-11-25",
+    "amount_in_kopecks": 32000,
+    "category": "study",
+    "description": "Підручник з Ruby"
+  }
+]
