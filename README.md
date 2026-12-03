@@ -21,8 +21,8 @@
 | 3 | Судоку | ✅ Виконано  |[lab03](https://github.com/ValeriiaKhomychenko/Ruby/blob/main/lab03/sudocu.rb)|
 | 4 | Морський бій | ✅ Виконано | [lab04](https://github.com/ValeriiaKhomychenko/Ruby/blob/main/lab04) |
 | 5 | Контрольна робота | ✅ Виконано | [kr](https://github.com/ValeriiaKhomychenko/Ruby/tree/main/kr)
-| 6 | Основи ООП | ⬜ Не розпочато | — |
-| 7 | Класи та успадкування | ⬜ Не розпочато | — |
+| 6 | ExpenseTracker | ✅ Виконано | [lab05](https://github.com/ValeriiaKhomychenko/Ruby/tree/main/lab05) |
+| 7 | Аналіз успішності студентів | ✅ Виконано |[lab06](https://github.com/ValeriiaKhomychenko/Ruby/tree/main/lab06) |
 
 **Позначення статусів:**
 
@@ -60,4 +60,4 @@ ruby main.rb
 
 ---
 
-**Останнє оновлення:** 18.11.2026
+**Останнє оновлення:** 03.12.2026
