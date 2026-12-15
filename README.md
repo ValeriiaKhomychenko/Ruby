@@ -20,12 +20,12 @@
 | 2 | Пиріг з родзинками | ✅ Виконано | [lab02](https://github.com/ValeriiaKhomychenko/Ruby/blob/main/lab02/pie.rb)|
 | 3 | Судоку | ✅ Виконано  |[lab03](https://github.com/ValeriiaKhomychenko/Ruby/blob/main/lab03/sudocu.rb)|
 | 4 | Морський бій | ✅ Виконано | [lab04](https://github.com/ValeriiaKhomychenko/Ruby/blob/main/lab04) |
-| 5 | Контрольна робота | ✅ Виконано | [kr](https://github.com/ValeriiaKhomychenko/Ruby/tree/main/kr)
-| 6 | ExpenseTracker | ✅ Виконано | [lab05](https://github.com/ValeriiaKhomychenko/Ruby/tree/main/lab05) |
-| 7 | Аналіз успішності студентів | ✅ Виконано |[lab06](https://github.com/ValeriiaKhomychenko/Ruby/tree/main/lab06) |
-| 8 | Систему обробки замовлень інтернет-магазину |🚧 У процесі виконання |
-| 9 | Універсальну систему перевірки даних користувачів |🚧 У процесі виконання |
-| 10 | Систему обробки подій (EventBus) |🚧 У процесі виконання |
+| kr| Контрольна робота | ✅ Виконано | [kr](https://github.com/ValeriiaKhomychenko/Ruby/tree/main/kr) | 
+| 5 | ExpenseTracker | ✅ Виконано | [lab05](https://github.com/ValeriiaKhomychenko/Ruby/tree/main/lab05) |
+| 6 | Аналіз успішності студентів | ✅ Виконано |[lab06](https://github.com/ValeriiaKhomychenko/Ruby/tree/main/lab06) |
+| 7 | Систему обробки замовлень інтернет-магазину | ✅ Виконано | [lab07](https://github.com/ValeriiaKhomychenko/Ruby/tree/main/lab07) |
+| 8 | Універсальну систему перевірки даних користувачів | ✅ Виконано | [lab08](https://github.com/ValeriiaKhomychenko/Ruby/tree/main/lab08) | 
+| 9 | Систему обробки подій (EventBus) | ✅ Виконано | [lab09](https://github.com/ValeriiaKhomychenko/Ruby/tree/main/lab09) | 
 
 **Позначення статусів:**
 
@@ -63,4 +63,4 @@ ruby main.rb
 
 ---
 
-**Останнє оновлення:** 14.12.2026
+**Останнє оновлення:** 15.12.2026
